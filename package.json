@@ -1,0 +1,22 @@
+{
+  "name": "hfnode",
+  "version": "0.1.0",
+  "description": "Hugging Face Hub CLI in pure Node.js — sign in, list repos, upload, download, cache. No Python.",
+  "type": "module",
+  "bin": {
+    "hf": "bin/hf.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "license": "MIT",
+  "dependencies": {},
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ]
+}
