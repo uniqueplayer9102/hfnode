@@ -1,4 +1,4 @@
-# hf-cli
+# hfnode
 
 A Hugging Face Hub CLI written in plain Node.js. No Python, no dependencies — just `fetch`, `fs` and streams. It speaks the real Hub API, so it works with huggingface.co or anything else that implements the same endpoints.
 
